@@ -1,0 +1,47 @@
+{
+  "schema_version": "day24-l3a-output-v2",
+  "case_id": "L3A_MOCK_028",
+  "assessment": {
+    "primary_issue": "insufficient_evidence",
+    "case_status": "needs_investigation",
+    "confidence": 0.2
+  },
+  "affected_entities": {
+    "order_ids": [],
+    "item_ids": [],
+    "seller_ids": [],
+    "payment_references": [],
+    "shipment_ids": []
+  },
+  "root_cause_analysis": {
+    "ranked_causes": [
+      {
+        "cause_code": "ORDER_NOT_FOUND",
+        "rank": 1
+      }
+    ],
+    "responsible_parties": [
+      {
+        "party_type": "unknown",
+        "party_id": null
+      }
+    ]
+  },
+  "evidence_refs": [
+    "ev_MOCK_7sutH6M_0Z27ok8vrQ1B5RZsGJy0CFc3",
+    "ev_MOCK_rpABSHO0IEoHs7Mi4ByI883mMZtW3zKs",
+    "ev_MOCK_iq06woEXVRtCOsZGyOWt5Tzh4zuK7cKl",
+    "ev_MOCK_N7Qtv-s9Ar9XCgLKZwIkdvPVYiFzdP9t",
+    "ev_MOCK_yNuXAxbWqgToafJDNIoyB-23I8T_Trvq",
+    "ev_MOCK_JuDTelVGQV_vemYo2MmkpEBJNeBacAyt"
+  ],
+  "data_conflicts": [],
+  "financial_resolution": {
+    "currency": "BRL",
+    "recommended_refund_brl": 0,
+    "refund_lines": []
+  },
+  "resolution_actions": [
+    "ESCALATE_TO_MANUAL_REVIEW"
+  ]
+}

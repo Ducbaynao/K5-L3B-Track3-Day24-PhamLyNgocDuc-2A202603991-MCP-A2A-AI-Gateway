@@ -1,0 +1,63 @@
+{
+  "schema_version": "day24-l3a-output-v2",
+  "case_id": "L3A_MOCK_032",
+  "assessment": {
+    "primary_issue": "late_delivery_logistics",
+    "case_status": "action_required",
+    "confidence": 0.9
+  },
+  "affected_entities": {
+    "order_ids": [
+      "aee019a48962151b8f0a5f2667523a69"
+    ],
+    "item_ids": [
+      "aee019a48962151b8f0a5f2667523a69#1"
+    ],
+    "seller_ids": [
+      "f46490624488d3ff7ce78613913a7711"
+    ],
+    "payment_references": [
+      "pay_25d71d0297076d60"
+    ],
+    "shipment_ids": [
+      "shp_14bae59396f1cc13"
+    ]
+  },
+  "root_cause_analysis": {
+    "ranked_causes": [
+      {
+        "cause_code": "LOGISTICS_DELIVERY_AFTER_ESTIMATE",
+        "rank": 1
+      }
+    ],
+    "responsible_parties": [
+      {
+        "party_type": "logistics_provider",
+        "party_id": "carrier_loggi"
+      }
+    ]
+  },
+  "evidence_refs": [
+    "ev_MOCK_uY2DSwslVwjcOG_HeX4GMauFTuWZmqEc",
+    "ev_MOCK_7JD4Fc4XbAkZfmWtT_VOcqzRZYvX1oHY",
+    "ev_MOCK_KOBay4W5cDqQ-jiPDOoD5PagmGdIEXc5",
+    "ev_MOCK_0WzMQfXxODvuLzN0L41m4pNXnPTOWkAV",
+    "ev_MOCK_y6cO0LBCll9xzg0x9UKJ81yuHRhbRKMB",
+    "ev_MOCK_tm0ZOSZfNGC6eZN_9uravdBbPlvs3Cbn"
+  ],
+  "data_conflicts": [],
+  "financial_resolution": {
+    "currency": "BRL",
+    "recommended_refund_brl": 12.57,
+    "refund_lines": [
+      {
+        "reason_code": "LATE_DELIVERY_FREIGHT",
+        "amount_brl": 12.57,
+        "entity_id": "aee019a48962151b8f0a5f2667523a69"
+      }
+    ]
+  },
+  "resolution_actions": [
+    "REFUND_FREIGHT_VALUE"
+  ]
+}

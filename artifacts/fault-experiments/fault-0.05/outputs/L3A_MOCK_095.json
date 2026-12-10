@@ -1,0 +1,58 @@
+{
+  "schema_version": "day24-l3a-output-v2",
+  "case_id": "L3A_MOCK_095",
+  "assessment": {
+    "primary_issue": "unsupported_claim",
+    "case_status": "no_action",
+    "confidence": 0.9
+  },
+  "affected_entities": {
+    "order_ids": [
+      "19a0bf5e25218efc09e3b4e6b9f55c0f"
+    ],
+    "item_ids": [
+      "19a0bf5e25218efc09e3b4e6b9f55c0f#1"
+    ],
+    "seller_ids": [
+      "dbc22125167c298ef99da25668e1011f"
+    ],
+    "payment_references": [
+      "pay_f4b6e218487fbb1b"
+    ],
+    "shipment_ids": [
+      "shp_9ab7d78e468a362f"
+    ]
+  },
+  "root_cause_analysis": {
+    "ranked_causes": [
+      {
+        "cause_code": "DELIVERY_RECORD_CONTRADICTS_NONRECEIPT",
+        "rank": 1
+      }
+    ],
+    "responsible_parties": [
+      {
+        "party_type": "unknown",
+        "party_id": null
+      }
+    ]
+  },
+  "evidence_refs": [
+    "ev_MOCK_L-8O5kDD3fbHpWd4XkWZWenWEmgrSrrz",
+    "ev_MOCK_-G8-IhSieS9w149eGXVnrlm7OkgXM2Ig",
+    "ev_MOCK_81FcSHhQG1QXWm0MQfOT9Xv9qoTWn2aG",
+    "ev_MOCK_SuP2q5uIJhsHyin5ghLYLIA6bA_daTk6",
+    "ev_MOCK_AN_lT7_vpqXXHGKYOgAU2TmtOp4xNaTD",
+    "ev_MOCK_qHYA__c6-kqj6msK_sl3_WGqFzf45PMC",
+    "ev_MOCK_-2Jnkw4hCyNJrQiuwlPkOVWwSLROOj-X"
+  ],
+  "data_conflicts": [],
+  "financial_resolution": {
+    "currency": "BRL",
+    "recommended_refund_brl": 0.0,
+    "refund_lines": []
+  },
+  "resolution_actions": [
+    "EXPLAIN_DELIVERY_RECORD"
+  ]
+}
